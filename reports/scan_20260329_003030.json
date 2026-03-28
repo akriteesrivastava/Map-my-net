@@ -1,0 +1,9 @@
+{
+    "scan_type": "host_discovery_arp",
+    "target": "scanme.nmap.org",
+    "command": "ARP broadcast \u2192 scanme.nmap.org",
+    "start_time": "2026-03-29T00:30:27.244390",
+    "end_time": "2026-03-29T00:30:30.279564",
+    "hosts": [],
+    "count": 0
+}

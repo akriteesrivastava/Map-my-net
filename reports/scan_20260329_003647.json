@@ -1,0 +1,132 @@
+{
+    "scan_type": "full_tcp_scan",
+    "target": "192.168.25.122",
+    "command": "nmap -sT -p- -T4 192.168.25.122",
+    "start_time": "2026-03-29T00:32:49.898591",
+    "end_time": "2026-03-29T00:36:47.346735",
+    "hosts": {
+        "192.168.25.122": {
+            "status": "up",
+            "hostname": "",
+            "ports": {
+                "135": {
+                    "proto": "tcp",
+                    "state": "open",
+                    "name": "msrpc",
+                    "product": "",
+                    "version": "",
+                    "extrainfo": "",
+                    "cpe": ""
+                },
+                "139": {
+                    "proto": "tcp",
+                    "state": "open",
+                    "name": "netbios-ssn",
+                    "product": "",
+                    "version": "",
+                    "extrainfo": "",
+                    "cpe": ""
+                },
+                "445": {
+                    "proto": "tcp",
+                    "state": "open",
+                    "name": "microsoft-ds",
+                    "product": "",
+                    "version": "",
+                    "extrainfo": "",
+                    "cpe": ""
+                },
+                "902": {
+                    "proto": "tcp",
+                    "state": "open",
+                    "name": "iss-realsecure",
+                    "product": "",
+                    "version": "",
+                    "extrainfo": "",
+                    "cpe": ""
+                },
+                "912": {
+                    "proto": "tcp",
+                    "state": "open",
+                    "name": "apex-mesh",
+                    "product": "",
+                    "version": "",
+                    "extrainfo": "",
+                    "cpe": ""
+                },
+                "5040": {
+                    "proto": "tcp",
+                    "state": "open",
+                    "name": "",
+                    "product": "",
+                    "version": "",
+                    "extrainfo": "",
+                    "cpe": ""
+                },
+                "6646": {
+                    "proto": "tcp",
+                    "state": "open",
+                    "name": "",
+                    "product": "",
+                    "version": "",
+                    "extrainfo": "",
+                    "cpe": ""
+                },
+                "49664": {
+                    "proto": "tcp",
+                    "state": "open",
+                    "name": "",
+                    "product": "",
+                    "version": "",
+                    "extrainfo": "",
+                    "cpe": ""
+                },
+                "49665": {
+                    "proto": "tcp",
+                    "state": "open",
+                    "name": "",
+                    "product": "",
+                    "version": "",
+                    "extrainfo": "",
+                    "cpe": ""
+                },
+                "49666": {
+                    "proto": "tcp",
+                    "state": "open",
+                    "name": "",
+                    "product": "",
+                    "version": "",
+                    "extrainfo": "",
+                    "cpe": ""
+                },
+                "49667": {
+                    "proto": "tcp",
+                    "state": "open",
+                    "name": "",
+                    "product": "",
+                    "version": "",
+                    "extrainfo": "",
+                    "cpe": ""
+                },
+                "49668": {
+                    "proto": "tcp",
+                    "state": "open",
+                    "name": "",
+                    "product": "",
+                    "version": "",
+                    "extrainfo": "",
+                    "cpe": ""
+                },
+                "49670": {
+                    "proto": "tcp",
+                    "state": "open",
+                    "name": "",
+                    "product": "",
+                    "version": "",
+                    "extrainfo": "",
+                    "cpe": ""
+                }
+            }
+        }
+    }
+}

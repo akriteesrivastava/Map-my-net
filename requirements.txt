@@ -1,0 +1,18 @@
+# Map My Net – Python Dependencies
+# Install with:  pip install -r requirements.txt
+#
+# Windows note: Scapy requires Npcap for raw-socket operations.
+# Download from: https://npcap.com/
+#
+# OS detection & SYN scan require Run as Administrator.
+
+# ── Core scanning ──────────────────────────────────────────────────────────────
+python-nmap>=0.7.1          # Nmap Python binding (wraps the nmap binary)
+scapy>=2.5.0                # Packet crafting, ARP scan, traceroute, ICMP ping
+
+# ── Web service scanning ───────────────────────────────────────────────────────
+requests>=2.31.0            # HTTP/HTTPS probing & header analysis
+urllib3>=2.0.0              # Underlying transport (TLS warning suppression)
+
+# ── Terminal UI ────────────────────────────────────────────────────────────────
+colorama>=0.4.6             # Cross-platform ANSI colour support (Windows safe)

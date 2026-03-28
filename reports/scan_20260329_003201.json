@@ -1,0 +1,16 @@
+{
+    "scan_type": "host_discovery_arp",
+    "target": "192.168.25.122",
+    "command": "ARP broadcast \u2192 192.168.25.122",
+    "start_time": "2026-03-29T00:32:00.963303",
+    "end_time": "2026-03-29T00:32:01.088238",
+    "hosts": [
+        {
+            "ip": "192.168.25.122",
+            "mac": "6c:6a:77:05:b7:cf",
+            "status": "up",
+            "hostname": ""
+        }
+    ],
+    "count": 1
+}
